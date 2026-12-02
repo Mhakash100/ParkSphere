@@ -1,0 +1,65 @@
+﻿# Flutter
+frontend/.dart_tool/
+frontend/build/
+frontend/.flutter-plugins
+frontend/.flutter-plugins-dependencies
+
+# Spring Boot / Maven
+backend/target/
+backend/m2_repo/
+backend/.mvn/wrapper/maven-wrapper.jar
+
+# IDE
+.idea/
+.vscode/
+
+# Sensitive configuration
+.env
+.env.*
+!.env.example
+backend/src/main/resources/application.properties
+**/application-local.properties
+**/application-secret.properties
+
+# Java
+*.class
+*.log
+
+# Backup and recovery folders
+/_backups/
+/_recovery_snapshot_*/
+/audit/
+/memory/
+/.claude/
+
+# Temporary files
+raw_bytes.bin
+temp_output.txt
+backup_content.txt
+current.txt
+current_content.txt
+final_content.txt
+original.txt
+test.txt
+verified.txt
+
+# Nested backups and temporary copies
+**/backup/
+**/backups/
+**/*.bak
+**/*.bak[0-9]*
+**/*.backup
+**/*.old
+**/*.orig
+**/*.new
+**/*.pre_*_backup
+**/*.patch
+
+# Maven credentials/settings
+backend/settings.xml
+
+# Temporary Python helper inside backend source
+backend/src/main/java/com/parksphere/backend/controller/fix_booking.py
+
+# Exclude destructive database reset script until reviewed
+/parksphere_schema.sql

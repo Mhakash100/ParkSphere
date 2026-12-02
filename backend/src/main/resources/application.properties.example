@@ -1,0 +1,14 @@
+﻿server.port=8080
+spring.application.name=parksphere-backend
+
+spring.datasource.url=jdbc:mysql://localhost:3306/parksphere_db?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+spring.datasource.username=${DB_USERNAME}
+spring.datasource.password=${DB_PASSWORD}
+spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
+
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=false
+spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.MySQLDialect
+
+jwt.secret=${JWT_SECRET}
+jwt.expiration=86400000

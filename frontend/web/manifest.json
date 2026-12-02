@@ -1,0 +1,11 @@
+{
+  "name": "ParkSphere — Smart Parking Management",
+  "short_name": "ParkSphere",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0B1120",
+  "theme_color": "#3B82F6",
+  "description": "Enterprise Smart Parking Management SaaS Platform",
+  "orientation": "any",
+  "prefer_related_applications": false
+}
